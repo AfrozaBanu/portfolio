@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Your Name — Portfolio</title>
+  <meta name="description" content="Portfolio of Your Name — Web Developer / Designer" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav">
+      <a class="logo" href="#">AFROZA BANU</a>
+      <button id="menuToggle" class="menu-toggle" aria-expanded="false" aria-controls="navMenu">Menu</button>
+      <ul id="navMenu" class="nav-links" role="menubar">
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="hero" class="hero">
+      <div class="hero-inner">
+        <img src="assets/avatar.jpg" alt="Your Name" class="avatar" />
+        <div>
+          <h1>Hi, I’m <span class="accent">AFROZA BANU</span></h1>
+          <p class="lead">A frontend developer who builds accessible, performant websites.</p>
+          <p>
+            <a href="#projects" class="btn">See projects</a>
+            <a href="#contact" class="btn btn-outline">Get in touch</a>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="container section">
+      <h2>About</h2>
+      <p>Short intro about you: what you do, tools you use, where you’re based, and what you’re looking for.</p>
+    </section>
+
+    <section id="projects" class="container section">
+      <h2>Projects</h2>
+      <div class="projects-grid">
+        <!-- Repeat project cards -->
+        <article class="card">
+          <img src="assets/project-1.png" alt="Project 1 screenshot" />
+          <div class="card-body">
+            <h3>Project One</h3>
+            <p>Short project description — tech used, role, brief result.</p>
+            <p class="card-actions">
+              <a href="#" target="_blank" rel="noopener">Live</a>
+              <a href="#" target="_blank" rel="noopener">Code</a>
+            </p>
+          </div>
+        </article>
+        <!-- more projects -->
+      </div>
+    </section>
+
+    <section id="skills" class="container section">
+      <h2>Skills</h2>
+      <ul class="skills">
+        <li>HTML</li>
+        <li>CSS / Tailwind / SASS</li>
+        <li>JavaScript / TypeScript</li>
+        <li>React / Next.js</li>
+      </ul>
+    </section>
+
+    <section id="contact" class="container section">
+      <h2>Contact</h2>
+      <p>Interested in working together? Email: <a href="mailto:you@example.com">you@example.com</a></p>
+      <form id="contactForm" class="contact-form" action="#" novalidate>
+        <label>
+          Name
+          <input name="name" required />
+        </label>
+        <label>
+          Email
+          <input name="email" type="email" required />
+        </label>
+        <label>
+          Message
+          <textarea name="message" rows="4" required></textarea>
+        </label>
+        <button type="submit" class="btn">Send</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="year"></span> Your Name — <a href="https://github.com/yourusername" target="_blank" rel="noopener">GitHub</a></p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
